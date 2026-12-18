@@ -36,6 +36,7 @@ For an assistant-assisted workflow, copy `PROMPT.txt`, fill in its task fields, 
 | Content navigation | Chapter names and small circles at the top |
 | Cover and chapter dividers | No navigation |
 | Footer | No page numbers or navigation icons |
+| Callouts and diagrams | No shaded callout boxes, left-bar blocks, or tinted flowchart nodes; bottom takeaways in plain sans-serif text |
 
 Font fallbacks allow compilation on systems without the Mac fonts. Their glyph shapes and spacing may differ slightly. The default font sizes, margins, and title positions follow the original presentation style.
 
@@ -57,6 +58,7 @@ Leave any unused field empty, for example `\deckcover{Title}{}{}{}`. Each chapte
 \begin{frame}[t]{Slide title}
   \subtitleline{Optional secondary text}
   Body text with \highlightvalue{a key point}.
+  \takeaway{One-sentence slide takeaway.}
 \end{frame}
 ```
 
@@ -106,6 +108,11 @@ The template loads `booktabs` and `tabularx`. Use three-line tables and the `Y` 
 ## Presentation workflow
 
 Use clear chapter names and give more space to the main points. Keep longer explanations in separate speaker notes. Prefer real materials and screenshots, and use thin red circles to direct attention to the relevant evidence.
+
+- Place a core-question and argument-overview slide right after the cover, and close content slides with a single plain sans-serif takeaway sentence rather than unanswered rhetorical questions or blank quiz prompts.
+- Frame theory at the macro level before signaling micro-level examples ("Taking ... as an example"), return to the macro frame afterward, and state system boundaries explicitly whenever the observation scope shifts.
+- Avoid unreadable full-page text screenshots and watermarked or truncated clippings: crop report headlines/leads with a source hyperlink, typeset legal or classic quotations cleanly, verify every arrow's causal direction in diagrams (separating policy triggers from pre-existing structural conditions), and limit methodological caveats to 2–3 key reminders rather than per-slide disclaimers.
+- Use Arabic numerals for amounts, percentages, years, and counts in speaker scripts, and number references sequentially as `[1]–[n]` with corresponding slide numbers.
 
 Slide count, videos, contact information, group members, and visible source pages depend on the specific presentation. Keep source materials available for verification.
 
